@@ -1,0 +1,12 @@
+# MATLAB 自动保存与生成文件
+*.asv
+*.m~
+*.mat
+
+# 本地构建与工作目录
+work/
+.workbuddy/
+
+# 系统文件
+Thumbs.db
+.DS_Store
