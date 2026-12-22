@@ -3,7 +3,7 @@
 MATLAB 自主实现的单通道谱减法语音增强仿真，对应「语音信号处理小论文（仿真实现类）」第 23 题。项目不调用语音增强类工具箱函数，从分帧加窗、噪声幅度谱估计、谱减增益、帧间平滑到重叠相加重构全部手写实现，并围绕**音乐噪声**开展消融实验、纯噪声残余分析与参数扫描。
 
 - 仓库地址：<https://github.com/Rainy011/speech-signal-processing>
-- 论文 PDF：[paper/spectral-subtraction-report.pdf](paper/spectral-subtraction-report.pdf)
+- 论文 PDF（公开版，封面个人信息留空）：[paper/spectral-subtraction-report.pdf](paper/spectral-subtraction-report.pdf)
 
 ![基本谱减、改进谱减与全波整流的输出语谱图](figures/fig4_2_output_spec.png)
 
